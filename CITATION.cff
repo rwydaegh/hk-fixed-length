@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper below."
+title: "Counterexamples to the optimality of Han–Kobayashi coding at every fixed letter length"
+authors:
+  - family-names: Wydaeghe
+    given-names: Robin
+    orcid: "https://orcid.org/0000-0002-1374-0118"
+    affiliation: "Department of Information Technology, Ghent University–imec, Belgium"
+version: "1"
+date-released: 2026-12-19
+repository-code: "https://github.com/rwydaegh/hk-fixed-length"
+url: "https://robinwydaeghe.com/hk-fixed-length/"
+preferred-citation:
+  type: generic
+  title: "Counterexamples to the optimality of Han–Kobayashi coding at every fixed letter length"
+  authors:
+    - family-names: Wydaeghe
+      given-names: Robin
+      orcid: "https://orcid.org/0000-0002-1374-0118"
+      affiliation: "Department of Information Technology, Ghent University–imec, Belgium"
+  year: 2026
+  version: "1"
+  doi: "10.5281/zenodo.25411549"
