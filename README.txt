@@ -1,11 +1,14 @@
 Counterexamples to the optimality of Han–Kobayashi coding at every fixed letter length
 Robin Wydaeghe
-Supplement to version 1, 19 December 2026
+Second Lean supplement, 19 December 2026
 
-This archive contains a partial formalization in Lean. The paper is a
-separate PDF. Read SCOPE.md for the precise limits of the formal results.
-In particular, the main theorem still has unproved channel hypotheses in
-Lean. A successful build checks the statements in the source files.
+This supplement proves Theorems 1, 9 and 10 in Lean 4. The paper is a
+separate PDF. SCOPE.md explains the definitions, points to the main results
+and describes differences between the formal proofs and the paper.
+
+The original supplement on Zenodo is available with version 1 of the paper
+at https://doi.org/10.5281/zenodo.25411549. It left two channel estimates
+unproved. The present supplement includes both proofs.
 
 To verify the files, run the following command in this directory.
 
@@ -23,9 +26,12 @@ of disk space. Run these commands on Linux, macOS or Windows with WSL.
     LEAN_NUM_THREADS=2 lake build +Letters:olean
     lake env lean Check.lean
 
-The final command prints the axioms for selected results. The only expected
+The last command prints three statements and checks eight results. Expected
 axioms are propext, Classical.choice and Quot.sound. See Check.lean for
-the names. The source files are UTF-8. No third-party library is bundled.
+the names. Lake may also suggest switching to Lean's new module system
+for imports from Mathlib. These messages do not affect the proofs.
+
+The source files are UTF-8. No third-party library is bundled.
 
 OpenAI Codex agents wrote the Lean code as part of the research directed
 by Robin Wydaeghe.

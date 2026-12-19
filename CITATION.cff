@@ -6,7 +6,7 @@ authors:
     given-names: Robin
     orcid: "https://orcid.org/0000-0002-1374-0118"
     affiliation: "Department of Information Technology, Ghent University–imec, Belgium"
-version: "1"
+version: "2"
 date-released: 2026-12-19
 repository-code: "https://github.com/rwydaegh/hk-fixed-length"
 url: "https://robinwydaeghe.com/hk-fixed-length/"

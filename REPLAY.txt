@@ -1,0 +1,14 @@
+Lean 4.36.0, export format 3.1.0
+1842 public theorem roots found
+Axioms used: Classical.choice, Quot.sound, propext
+Lean4Lean checked 68071 declarations including dependencies.
+The Lean reference kernel accepted the same export in paranoid mode.
+These checks cover the Lean declarations. They do not compare the proofs with the PDF.
+
+SHA-256
+31b211baa2c8b8688916be41cd1f91ea7e630df8a19adc0169662d14da7bd5ec  proof.ndjson
+df175c8343389550f1a5a5869787c980ddfc2d0423ef590a6c1fa8defd9e2c96  roots.txt
+db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00  lean
+8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5  leanexport
+baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97  lean4lean
+cd9a6ddb5fbf8f649c789dc905236e1ddee9fb32a323c141a4e63478f72e47b6  leanchecker-paranoid
