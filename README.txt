@@ -6,9 +6,9 @@ This supplement proves Theorems 1, 9 and 10 in Lean 4. The paper is a
 separate PDF. SCOPE.md explains the definitions, points to the main results
 and describes differences between the formal proofs and the paper.
 
-The original supplement on Zenodo is available with version 1 of the paper
-at https://doi.org/10.5281/zenodo.25411549. It left two channel estimates
-unproved. The present supplement includes both proofs.
+The PDF and this proof are available on Zenodo at
+https://doi.org/10.5281/zenodo.25411549. The first GitHub release
+(v1.0) preserves the earlier proof with two open channel estimates.
 
 To verify the files, run the following command in this directory.
 

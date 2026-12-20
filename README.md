@@ -12,7 +12,7 @@ If we allow a positive loss in rate, one finite letter length suffices to approx
 
 The Lean files prove Theorems 1, 9 and 10. The [proof guide](SCOPE.md) compares their statements and proofs with the paper. [Check.lean](formal/Check.lean) prints the three statements and lists the axioms used by eight results.
 
-The [original deposit](https://doi.org/10.5281/zenodo.25411549) and the [v1.0 release](https://github.com/rwydaegh/hk-fixed-length/releases/tag/v1.0) contain a partial formalization. This supplement proves both channel estimates left open there. The revised PDF credits the Lean work and links to this repository. The mathematical text is unchanged.
+[Zenodo](https://doi.org/10.5281/zenodo.25411549) and the [second GitHub release](https://github.com/rwydaegh/hk-fixed-length/releases/tag/lean-v2) contain the same PDF and Lean supplement. The [first GitHub release](https://github.com/rwydaegh/hk-fixed-length/releases/tag/v1.0) preserves the earlier proof, which left two channel estimates open.
 
 Install Git and [Elan](https://github.com/leanprover/elan). From the repository root, run
 
